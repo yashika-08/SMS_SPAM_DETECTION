@@ -22,6 +22,10 @@ if st.button("Check"):
             st.error("🚨 The message is Spam")
     else:
         st.warning("⚠️ Please enter a message before checking.")
+        
+""" To run the streamlit app run the command: python -m streamlit run app.py """
+"""The streamlit app is deployed at: https://spamsense.streamlit.app/"""
+
 
 
     
